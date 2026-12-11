@@ -86,6 +86,7 @@ Azure Policy, RBAC, Key Vault, private networking, monitoring and FinOps for pla
 <tr><td><b>AZ-400</b> · DevOps Engineer Expert</td><td>Microsoft</td><td><a href="https://learn.microsoft.com/api/credentials/share/en-us/AlenToholj-2009/DB331F78114B0761">✔ verify</a></td></tr>
 <tr><td><b>AZ-104</b> · Azure Administrator Associate</td><td>Microsoft</td><td><a href="https://learn.microsoft.com/api/credentials/share/en-us/AlenToholj-2009/710E750EEFA6EBD0?sharingId=DEA67547D200D4A9">✔ verify</a></td></tr>
 <tr><td><b>AZ-900</b> · Azure Fundamentals</td><td>Microsoft</td><td><a href="https://learn.microsoft.com/api/credentials/share/en-us/AlenToholj-2009/BC2DEE263AC0C649?sharingId=DEA67547D200D4A9">✔ verify</a></td></tr>
+<tr><td><b>HCTA0-004</b> · Terraform Associate</td><td>HashiCorp</td><td><a href="https://www.credly.com/badges/2e583d95-ad38-4f43-aa46-1289bee49e10">✔ verify</a></td></tr>
 <tr><td><b>CLF-C02</b> · AWS Certified Cloud Practitioner</td><td>Amazon Web Services</td><td><a href="https://www.credly.com/badges/e24d36be-bf69-4180-8a0c-c238c6bbe23c/linked_in_profile">✔ verify</a></td></tr>
 <tr><td><b>RHCSA</b> · Red Hat Certified System Administrator</td><td>Red Hat</td><td><a href="https://www.credly.com/badges/5a2ef478-5955-449c-9046-cee45d83b927/linked_in_profile">✔ verify</a></td></tr>
 <tr><td><b>LPIC-1</b> · Linux Administrator</td><td>Linux Professional Institute</td><td><a href="https://cs.lpi.org/caf/Xamman/certification/verify/LPI000511607/7ccdb96qh8">✔ verify</a></td></tr>
